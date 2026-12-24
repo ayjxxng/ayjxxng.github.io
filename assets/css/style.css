@@ -157,6 +157,13 @@ h2 {
   border-radius: 6px;
 }
 
+/* ---------------- News ---------------- */
+.news { list-style: none; margin: 0; padding: 0; }
+.news li { display: flex; gap: 18px; padding: 5px 0; }
+.news__when { flex: 0 0 76px; color: var(--muted); font-size: 0.88rem; white-space: nowrap; padding-top: 2px; }
+.news__what { color: var(--ink-soft); font-size: 0.94rem; }
+.news__what strong { color: var(--ink); font-weight: 600; }
+
 /* ---------------- Publications ---------------- */
 /* Korea University crimson highlight */
 .ku { color: var(--crimson); font-weight: 600; }
@@ -235,6 +242,8 @@ a.ku:hover { color: #6e1622; border-bottom-color: #6e1622; }
   .intro__text h1 { font-size: 1.8rem; }
   .tl__head { flex-direction: column; gap: 0; }
   .tl__when { white-space: normal; }
+  .news li { flex-direction: column; gap: 0; padding: 7px 0; }
+  .news__when { flex: none; }
 }
 
 /* Patents & software item lists */
