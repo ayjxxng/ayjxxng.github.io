@@ -6,50 +6,65 @@
   <title>Ah-Yeong Jeong</title>
   <meta name="description" content="Ah-Yeong Jeong — M.S. student in Artificial Intelligence at Korea University, working on machine learning for brain signals and medical AI." />
   <meta name="author" content="Ah-Yeong Jeong" />
+  <!-- link preview (KakaoTalk, Slack, LinkedIn, X) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Ah-Yeong Jeong" />
+  <meta property="og:title" content="Ah-Yeong Jeong" />
+  <meta property="og:description" content="M.S. student in Artificial Intelligence at Korea University, working on machine learning for brain signals and medical AI." />
+  <meta property="og:url" content="https://ayjxxng.github.io/" />
+  <meta property="og:image" content="https://ayjxxng.github.io/assets/img/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Ah-Yeong Jeong, M.S. Student in Artificial Intelligence, Machine Intelligence Lab, Korea University" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <main class="page">
+  <div class="shell">
 
-    <!-- ============ HEADER ============ -->
-    <header class="intro">
-      <div class="intro__photo">
+    <!-- ============ PROFILE (stays in place on wide screens) ============ -->
+    <aside class="profile">
+      <div class="profile__photo">
         <img src="assets/img/profile.jpg" alt="Ah-Yeong Jeong" />
       </div>
-
-      <div class="intro__text">
+      <div class="profile__text">
         <h1>Ah-Yeong Jeong</h1>
-        <p class="affil">
-          M.S. Student in Artificial Intelligence<br />
-          <a href="https://milab.korea.ac.kr/" target="_blank" rel="noopener">Machine Intelligence Lab</a>,
+        <p class="profile__role">M.S. Student in Artificial Intelligence</p>
+        <p class="profile__affil">
+          <a href="https://milab.korea.ac.kr/" target="_blank" rel="noopener">Machine Intelligence Lab</a><br />
           Korea University
         </p>
-
-        <ul class="links" aria-label="Links">
-          <li><a href="mailto:wjddkdud6469@korea.ac.kr">Email</a></li>
-          <li><a href="https://scholar.google.com/citations?user=4oeSvi0AAAAJ" target="_blank" rel="noopener">Google&nbsp;Scholar</a></li>
-          <li><a href="https://github.com/ayjxxng" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="https://www.linkedin.com/in/ah-yeong-jeong" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="assets/files/Ah-Yeong-Jeong-CV.pdf" target="_blank" rel="noopener">CV</a></li>
+        <ul class="links links--icons" aria-label="Links">
+          <li><a href="mailto:wjddkdud6469@korea.ac.kr" aria-label="Email" title="Email"><svg aria-hidden="true" focusable="false" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M48 64c-26.5 0-48 21.5-48 48 0 15.1 7.1 29.3 19.2 38.4l208 156c17.1 12.8 40.5 12.8 57.6 0l208-156c12.1-9.1 19.2-23.3 19.2-38.4 0-26.5-21.5-48-48-48L48 64zM0 196L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-188-198.4 148.8c-34.1 25.6-81.1 25.6-115.2 0L0 196z"/></svg></a></li>
+          <li><a href="https://scholar.google.com/citations?user=4oeSvi0AAAAJ" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><svg aria-hidden="true" focusable="false" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M390.9 298.5s0 .1 .1 .1c9.2 19.4 14.4 41.1 14.4 64-.1 82.5-66.9 149.4-149.4 149.4S106.7 445.1 106.7 362.7c0-22.9 5.2-44.6 14.4-64 1.7-3.6 3.6-7.2 5.6-10.7 4.4-7.6 9.4-14.7 15-21.3 27.4-32.6 68.5-53.3 114.4-53.3 33.6 0 64.6 11.1 89.6 29.9 9.1 6.9 17.4 14.7 24.8 23.5 5.6 6.6 10.6 13.8 15 21.3 2 3.4 3.8 7 5.5 10.5l-.1-.1zm26.4-18.8c-30.1-58.4-91-98.4-161.3-98.4s-131.2 40-161.3 98.4l-94.7-77 256-202.7 256 202.7-94.7 77.1 0-.1z"/></svg></a></li>
+          <li><a href="https://github.com/ayjxxng" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" focusable="false" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/ah-yeong-jeong" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true" focusable="false" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M416 32L31.9 32C14.3 32 0 46.5 0 64.3L0 447.7C0 465.5 14.3 480 31.9 480L416 480c17.6 0 32-14.5 32-32.3l0-383.4C448 46.5 433.6 32 416 32zM135.4 416l-66.4 0 0-213.8 66.5 0 0 213.8-.1 0zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77zM384.3 416l-66.4 0 0-104c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9l0 105.8-66.4 0 0-213.8 63.7 0 0 29.2 .9 0c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9l0 117.2z"/></svg></a></li>
+          <li><a href="assets/files/Ah-Yeong-Jeong-CV.pdf" target="_blank" rel="noopener" aria-label="CV" title="CV"><span class="icon-cv" aria-hidden="true">CV</span></a></li>
         </ul>
       </div>
-    </header>
+    </aside>
+
+    <main class="content">
 
     <!-- ============ ABOUT ============ -->
     <section class="section" id="about">
+      <h2>About Me</h2>
       <p>
         Hello! I am a master's student in Artificial Intelligence at
         <a class="ku" href="https://www.korea.ac.kr/sites/en/index.do" target="_blank" rel="noopener">Korea University</a>,
         advised by Prof.&nbsp;<a href="https://milab.korea.ac.kr/people/professor/" target="_blank" rel="noopener">Heung-Il&nbsp;Suk</a>
         in the <a href="https://milab.korea.ac.kr/" target="_blank" rel="noopener">Machine Intelligence Lab</a> (MILab).
-        My research centers on deep learning for neuroimaging and neural signals.
+        My research centers on <strong>deep learning for neuroimaging and neural signals</strong>.
         I develop methods that learn expressive representations of brain activity from
-        resting-state fMRI and EEG, aiming to advance the diagnosis of neurodevelopmental
-        and psychiatric disorders. Lately, I have been interested in foundation
-        models for brain signals and their translation into clinical practice.
+        <strong>resting-state fMRI and EEG</strong>, aiming to advance the diagnosis of neurodevelopmental
+        and psychiatric disorders. Lately, I have been interested in <strong>foundation
+        models for brain signals</strong> and their translation into clinical practice.
       </p>
       <p>
         I would be glad to connect. Please feel free to reach out via
@@ -71,30 +86,60 @@
     </section>
 
     <!-- ============ NEWS ============ -->
+    <!-- The first list is always shown (latest five). Older items go in the
+         second list, which the button below opens. To add news: put the new
+         item at the top of the first list and move its last item down. -->
     <section class="section" id="news">
       <h2>News</h2>
       <ul class="news">
         <li>
           <span class="news__when">Dec 2026</span>
-          <span class="news__what">CHORD was accepted to AAAI 2027 and selected for an <strong>oral presentation</strong>.</span>
+          <span class="news__what"><a href="https://arxiv.org/abs/2612.26484" target="_blank" rel="noopener">CHORD</a> was selected for an <strong>oral presentation</strong> at <strong>AAAI 2027</strong>.</span>
+        </li>
+        <li>
+          <span class="news__when">Dec 2026</span>
+          <span class="news__what"><a href="https://arxiv.org/abs/2612.26484" target="_blank" rel="noopener">CHORD</a> was accepted to <strong>AAAI 2027</strong>; the preprint is on <a href="https://arxiv.org/abs/2612.26484" target="_blank" rel="noopener">arXiv</a>, with <a href="https://github.com/ku-milab/CHORD" target="_blank" rel="noopener">code</a>.</span>
         </li>
         <li>
           <span class="news__when">Oct 2026</span>
-          <span class="news__what">TopoMamba was accepted to IEEE BIBM 2026.</span>
+          <span class="news__what">TopoMamba was accepted to <strong>IEEE BIBM 2026</strong>.</span>
+        </li>
+        <li>
+          <span class="news__when">Jul 2026</span>
+          <span class="news__what">Reviewer for <strong>AAAI 2027</strong>.</span>
         </li>
         <li>
           <span class="news__when">Dec 2025</span>
-          <span class="news__what">CWBrainNet was accepted to Medical Image Analysis.</span>
+          <span class="news__what"><a href="https://doi.org/10.1016/j.media.2025.103914" target="_blank" rel="noopener">CWBrainNet</a> was accepted to <strong>Medical Image Analysis</strong>.</span>
         </li>
+      </ul>
+      <ul class="news news--older" id="news-older">
         <li>
           <span class="news__when">Mar 2025</span>
-          <span class="news__what">Started my M.S. in Artificial Intelligence at Korea University (MILab).</span>
+          <span class="news__what">Started my M.S. in Artificial Intelligence at Korea University (<a href="https://milab.korea.ac.kr/" target="_blank" rel="noopener">MILab</a>).</span>
+        </li>
+        <li>
+          <span class="news__when">Feb 2025</span>
+          <span class="news__what">Graduated from Korea University with a B.Eng. in Biomedical Engineering and a B.S. in Brain and Cognitive Sciences.</span>
         </li>
         <li>
           <span class="news__when">Oct 2024</span>
-          <span class="news__what">Presented BrainWaveNet as an <strong>oral</strong> at MICCAI 2024; Best Paper Award finalist.</span>
+          <span class="news__what">Presented <a href="https://link.springer.com/chapter/10.1007/978-3-031-72069-7_6" target="_blank" rel="noopener">BrainWaveNet</a> as an <strong>oral</strong> at <strong>MICCAI 2024</strong>; <strong>Best Paper Award finalist</strong>.</span>
+        </li>
+        <li>
+          <span class="news__when">Sep 2024</span>
+          <span class="news__what"><a href="https://link.springer.com/chapter/10.1007/978-3-031-72069-7_6" target="_blank" rel="noopener">BrainWaveNet</a> was selected for an <strong>oral presentation</strong> at <strong>MICCAI 2024</strong>.</span>
+        </li>
+        <li>
+          <span class="news__when">Jun 2024</span>
+          <span class="news__what"><a href="https://link.springer.com/chapter/10.1007/978-3-031-72069-7_6" target="_blank" rel="noopener">BrainWaveNet</a> was accepted to <strong>MICCAI 2024</strong>.</span>
+        </li>
+        <li>
+          <span class="news__when">Nov 2023</span>
+          <span class="news__what">Joined <a href="https://milab.korea.ac.kr/" target="_blank" rel="noopener">MILab</a> as an undergraduate research intern.</span>
         </li>
       </ul>
+      <button type="button" class="news-toggle" id="news-toggle" aria-controls="news-older" aria-expanded="true" hidden>Show less</button>
     </section>
 
     <!-- ============ PUBLICATIONS ============ -->
@@ -104,70 +149,78 @@
 
       <ol class="pub-list">
         <li class="pub">
-          <div class="pub__title">
-            A Unified Spatiotemporal SSM for Dynamic Brain State Analysis in rs-fMRI
+          <div class="pub__figure">
+            <span class="ribbon ribbon--aaai">AAAI <span>2027</span></span>
+            <a class="pub__thumb" href="assets/img/pubs/chord.png" target="_blank" rel="noopener">
+              <img src="assets/img/pubs/chord_thumb.png" alt="Overview of CHORD" loading="lazy" />
+            </a>
           </div>
-          <div class="pub__authors">
-            <span class="me">Ah-Yeong Jeong</span>, Seungwoo Jeong, Da-Woon Heo, Heung-Il Suk
-          </div>
-          <div class="pub__venue">Under review, 2026</div>
-        </li>
-        <li class="pub">
-          <div class="pub__title">
-            CHORD: A State-Space EEG Foundation Model with Low-Rank Cross-Channel Coupling
-          </div>
-          <div class="pub__authors">
-            <span class="me">Ah-Yeong Jeong</span>, Heung-Il Suk
-          </div>
-          <div class="pub__venue">
-            AAAI Conference on Artificial Intelligence (AAAI), 2027 (to appear)
-            <span class="badge">Oral Presentation</span>
-          </div>
-          <div class="pub__links">
-            <a href="https://arxiv.org/abs/2612.26484" target="_blank" rel="noopener">Paper</a>
-            <a href="https://github.com/ku-milab/CHORD" target="_blank" rel="noopener">Code</a>
+          <div class="pub__body">
+            <div class="pub__title">CHORD: A State-Space EEG Foundation Model with Low-Rank Cross-Channel Coupling</div>
+            <div class="pub__authors"><span class="me">Ah-Yeong Jeong</span>, Heung-Il Suk</div>
+            <div class="pub__venue">AAAI Conference on Artificial Intelligence (AAAI), 2027 (to appear) <span class="badge">Oral Presentation</span></div>
+            <div class="pub__links">
+              <a href="https://arxiv.org/abs/2612.26484" target="_blank" rel="noopener">Paper</a>
+              <a href="https://github.com/ku-milab/CHORD" target="_blank" rel="noopener">Code</a>
+            </div>
           </div>
         </li>
         <li class="pub">
-          <div class="pub__title">
-            TopoMamba: Geometry-Attentive Re-Referencing and Spatially Conditioned Mamba for Motor Imagery Decoding
+          <div class="pub__figure">
+            <span class="ribbon ribbon--bibm">BIBM <span>2026</span></span>
+            <a class="pub__thumb" href="assets/img/pubs/topomamba.png" target="_blank" rel="noopener">
+              <img src="assets/img/pubs/topomamba_thumb.png" alt="Overview of TopoMamba" loading="lazy" />
+            </a>
           </div>
-          <div class="pub__authors">
-            <span class="me">Ah-Yeong Jeong</span>, Heung-Il Suk
-          </div>
-          <div class="pub__venue">IEEE International Conference on Bioinformatics and Biomedicine (BIBM), 2026 (to appear)</div>
-        </li>
-        <li class="pub">
-          <div class="pub__title">
-            Complex Wavelet-based Transformer for Neurodevelopmental Disorder Diagnosis
-            via Direct Modeling of Real and Imaginary Components
-          </div>
-          <div class="pub__authors">
-            <span class="me">Ah-Yeong Jeong</span><span class="star">*</span>,
-            Da-Woon Heo<span class="star">*</span>, Heung-Il Suk
-          </div>
-          <div class="pub__venue">Medical Image Analysis, 2026</div>
-          <div class="pub__links">
-            <a href="https://doi.org/10.1016/j.media.2025.103914" target="_blank" rel="noopener">Paper</a>
-            <a href="https://github.com/ku-milab/CWBrainNet" target="_blank" rel="noopener">Code</a>
+          <div class="pub__body">
+            <div class="pub__title">TopoMamba: Geometry-Attentive Re-Referencing and Spatially Conditioned Mamba for Motor Imagery Decoding</div>
+            <div class="pub__authors"><span class="me">Ah-Yeong Jeong</span>, Heung-Il Suk</div>
+            <div class="pub__venue">IEEE International Conference on Bioinformatics and Biomedicine (BIBM), 2026 (to appear)</div>
           </div>
         </li>
         <li class="pub">
-          <div class="pub__title">
-            BrainWaveNet: Wavelet-based Transformer for Autism Spectrum Disorder Diagnosis
+          <div class="pub__figure">
+            <span class="ribbon ribbon--media">MedIA <span>2026</span></span>
+            <a class="pub__thumb" href="assets/img/pubs/cwbrainnet.png" target="_blank" rel="noopener">
+              <img src="assets/img/pubs/cwbrainnet_thumb.png" alt="Overall architecture of CWBrainNet" loading="lazy" />
+            </a>
           </div>
-          <div class="pub__authors">
-            <span class="me">Ah-Yeong Jeong</span><span class="star">*</span>,
-            Da-Woon Heo<span class="star">*</span>, Eunsong Kang, Heung-Il Suk
+          <div class="pub__body">
+            <div class="pub__title">Complex Wavelet-based Transformer for Neurodevelopmental Disorder Diagnosis via Direct Modeling of Real and Imaginary Components</div>
+            <div class="pub__authors"><span class="me">Ah-Yeong Jeong</span><span class="star">*</span>, Da-Woon Heo<span class="star">*</span>, Heung-Il Suk</div>
+            <div class="pub__venue">Medical Image Analysis, 2026</div>
+            <div class="pub__links">
+              <a href="https://doi.org/10.1016/j.media.2025.103914" target="_blank" rel="noopener">Paper</a>
+              <a href="https://github.com/ku-milab/CWBrainNet" target="_blank" rel="noopener">Code</a>
+            </div>
           </div>
-          <div class="pub__venue">
-            Medical Image Computing and Computer Assisted Intervention (MICCAI), 2024
-            <span class="badge">Oral Presentation</span>
-            <span class="badge badge--honor">Best Paper Award Finalist</span>
+        </li>
+        <li class="pub">
+          <div class="pub__figure">
+            <span class="ribbon ribbon--miccai">MICCAI <span>2024</span></span>
+            <a class="pub__thumb" href="assets/img/pubs/brainwavenet.png" target="_blank" rel="noopener">
+              <img src="assets/img/pubs/brainwavenet_thumb.png" alt="Overview of BrainWaveNet" loading="lazy" />
+            </a>
           </div>
-          <div class="pub__links">
-            <a href="https://link.springer.com/chapter/10.1007/978-3-031-72069-7_6" target="_blank" rel="noopener">Paper</a>
-            <a href="https://github.com/ku-milab/BrainWaveNet" target="_blank" rel="noopener">Code</a>
+          <div class="pub__body">
+            <div class="pub__title">BrainWaveNet: Wavelet-based Transformer for Autism Spectrum Disorder Diagnosis</div>
+            <div class="pub__authors"><span class="me">Ah-Yeong Jeong</span><span class="star">*</span>, Da-Woon Heo<span class="star">*</span>, Eunsong Kang, Heung-Il Suk</div>
+            <div class="pub__venue">Medical Image Computing and Computer Assisted Intervention (MICCAI), 2024 <span class="badge">Oral Presentation</span> <span class="badge badge--honor">Best Paper Award Finalist</span></div>
+            <div class="pub__links">
+              <a href="https://link.springer.com/chapter/10.1007/978-3-031-72069-7_6" target="_blank" rel="noopener">Paper</a>
+              <a href="https://github.com/ku-milab/BrainWaveNet" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </li>
+      </ol>
+
+      <h3 class="subhead">Under Review</h3>
+      <ol class="pub-list pub-list--plain">
+        <li class="pub">
+          <div class="pub__body">
+            <div class="pub__title">A Unified Spatiotemporal SSM for Dynamic Brain State Analysis in rs-fMRI</div>
+            <div class="pub__authors"><span class="me">Ah-Yeong Jeong</span>, Seungwoo Jeong, Da-Woon Heo, Heung-Il Suk</div>
+            <div class="pub__venue">Under review, 2026</div>
           </div>
         </li>
       </ol>
@@ -207,12 +260,65 @@
     <!-- ============ FOOTER ============ -->
     <footer class="foot">
       <p>&copy; <span id="year"></span> Ah-Yeong Jeong &middot; Seoul, Republic of Korea</p>
+      <p class="foot__updated">Last updated: December 2026</p>
     </footer>
 
-  </main>
+    </main>
+
+  </div>
+
+  <!-- ============ FIGURE VIEWER (opens over the page) ============ -->
+  <dialog class="viewer" id="viewer" aria-label="Figure" tabindex="-1">
+    <button type="button" class="viewer__close" id="viewer-close" aria-label="Close" title="Close"><svg aria-hidden="true" focusable="false" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2 2l10 10M12 2L2 12" /></svg></button>
+    <img class="viewer__img" id="viewer-img" src="" alt="" />
+    <p class="viewer__cap"><span id="viewer-title"></span> <a id="viewer-link" href="#" target="_blank" rel="noopener" hidden>Paper</a></p>
+  </dialog>
 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
+
+    // News: show the latest items, keep older ones behind a toggle.
+    (function () {
+      var older = document.getElementById("news-older");
+      var btn = document.getElementById("news-toggle");
+      if (!older || !btn || !older.children.length) return;
+      var n = older.children.length;
+      function set(open) {
+        older.hidden = !open;
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+        btn.textContent = open ? "Show less" : "Show older news (" + n + ")";
+      }
+      btn.hidden = false;
+      set(false);
+      btn.addEventListener("click", function () { set(older.hidden); });
+    })();
+
+    // Publications: open a figure over the page instead of in a new tab.
+    (function () {
+      var dlg = document.getElementById("viewer");
+      if (!dlg || typeof dlg.showModal !== "function") return;   // fallback: the link opens the image
+      var img = document.getElementById("viewer-img");
+      var title = document.getElementById("viewer-title");
+      var link = document.getElementById("viewer-link");
+      document.querySelectorAll("a.pub__thumb").forEach(function (a) {
+        a.addEventListener("click", function (e) {
+          e.preventDefault();
+          var pub = a.closest(".pub");
+          var t = pub && pub.querySelector(".pub__title");
+          var paper = pub && pub.querySelector(".pub__links a");
+          img.src = a.getAttribute("href");
+          img.alt = a.querySelector("img").alt;
+          title.textContent = t ? t.textContent.trim() : "";
+          if (paper) { link.href = paper.href; link.textContent = paper.textContent.trim(); link.hidden = false; }
+          else { link.hidden = true; }
+          dlg.showModal();
+          dlg.focus();   // keep the focus ring off the close button on open
+        });
+      });
+      document.getElementById("viewer-close").addEventListener("click", function () { dlg.close(); });
+      dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });   // click outside the card
+      dlg.addEventListener("close", function () { img.removeAttribute("src"); });
+    })();
   </script>
 </body>
 </html>
