@@ -266,7 +266,7 @@ a.ku:hover { color: #6e1622; border-bottom-color: #6e1622; }
   justify-content: center;
   width: 250px;
   height: 150px;
-  padding: 18px 8px 8px;   /* top: keeps the figure clear of the venue ribbon */
+  padding: 12px 8px;       /* equal top and bottom, so every figure sits in the middle of the frame */
   background: #fff;
   border: 1px solid #e7ebef;
   border-radius: 8px;
